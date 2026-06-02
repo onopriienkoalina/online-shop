@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Online store</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="container">
+          <img src="./img/logo-header.svg" alt="Logo" class="header__logo" />
+          <nav class="header__nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="./index.html#shop" class="nav__link">shop</a>
+              </li>
+              <li class="nav__item">
+                <a href="./index.html" class="nav__link">mainpage</a>
+              </li>
+              <li class="nav__item">
+                <a href="./history.html" class="nav__link">our history</a>
+              </li>
+              <li class="nav__item">
+                <a href="./product.html" class="nav__link">all ites</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__cart">
+            <button type="button" class="cart__button" data-cart-open>
+              <img src="./img/cart.svg" alt="Cart" class="cart__button-icon" />
+            </button>
+            <button type="button" class="cart__login">
+              <img src="./img/login.svg" alt="Login" class="cart__login-icon" />
+            </button>
+          </div>
+        </div>
+        <div class="mobile__header">
+          <details class="menu menu--mobile">
+            <summary class="menu__toggle">
+              <img
+                src="img/mobile-menu.svg"
+                alt="mobile menu close"
+                class="menu__open"
+              />
+              <img
+                src="img/menu-close.svg"
+                alt="mobile menu close"
+                class="menu__close"
+              />
+            </summary>
+            <div class="menu__overlay">
+              <img
+                src="./img/logo-header.svg"
+                alt="Foxminded"
+                class="menu__overlay-logo"
+              />
+              <nav class="menu__nav">
+                <ul class="menu__list">
+                  <li class="menu__item">
+                    <a href="./index.html#shop" class="menu__link">shop</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="./index.html" class="menu__link">mainpage</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="./history.html" class="menu__link">our history</a>
+                  </li>
+                  <li class="menu__item">
+                    <a href="./product.html" class="menu__link">all ites</a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </details>
+          <img src="./img/logo-header.svg" alt="Foxminded" class="menu__logo" />
+          <div class="header__cart">
+            <button type="button" class="cart__button" data-cart-open>
+              <img src="./img/cart.svg" alt="Cart" class="cart__button-icon" />
+            </button>
+            <button type="button" class="cart__login">
+              <img src="./img/login.svg" alt="Login" class="cart__login-icon" />
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <section class="hero">
+          <div class="container">
+            <h1 class="hero__title">Discover foxlife</h1>
+            <p class="hero__text">
+              Lorem ipsum dolor sit amet consectetur. Phar eget turpis sem
+              ultricies dolor sit amet consectetur.
+            </p>
+          </div>
+        </section>
+        <section class="categories">
+          <div class="container">
+            <ul class="categories__list">
+              <li class="categories__item">
+                <div class="categories__item-text">
+                  <span class="categories__hashtag">#Food</span>
+                  <h2 class="categories__item-title item-title">
+                    <span class="item-title-container">Lorem ipsum</span> dolor
+                    sit amet ipsum
+                  </h2>
+                </div>
+                <img
+                  src="./img/chicken.png"
+                  alt="Chicken"
+                  class="categories__image"
+                />
+              </li>
+              <li class="categories__item">
+                <div class="categories__item-text">
+                  <span class="categories__hashtag">#Office</span>
+                  <h2 class="categories__item-title item-title">
+                    <span class="item-title-container">Lorem ipsum</span> dolor
+                    sit amet ipsum
+                  </h2>
+                </div>
+                <img
+                  src="./img/rooster.png"
+                  alt="Rooster"
+                  class="categories__image"
+                />
+              </li>
+              <li class="categories__item">
+                <div class="categories__item-text">
+                  <span class="categories__hashtag">#House</span>
+                  <h2 class="categories__item-title item-title">
+                    <span class="item-title-container">Lorem ipsum</span> dolor
+                    sit amet ipsum
+                  </h2>
+                </div>
+                <img src="./img/fox.png" alt="Fox" class="categories__image" />
+              </li>
+            </ul>
+            <a href="./product.html" class="categories__button all__button"
+              >All foxes</a
+            >
+          </div>
+        </section>
+        <section class="subscribe">
+          <div class="container">
+            <h3 class="subscribe__title">Join our newsletter</h3>
+            <p class="subscribe__text">
+              Lorem ipsum dolor sit amet consectetur. Molestie turpis quis
+              turpis fermentum egestas bibendum.Lorem ipsum dolor sit amet
+              consectetur.
+            </p>
+            <form class="subscribe__form">
+              <input
+                type="email"
+                class="form__input"
+                placeholder="Enter email"
+              />
+              <button type="submit" class="form__button">Subscribe</button>
+            </form>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__left">
+            <img src="./img/logo-footer.svg" alt="Logo" class="footer__logo" />
+            <p class="footer__text">
+              Lorem ipsum dolor sit amet consectetur consectetur
+            </p>
+            <p class="footer__phone">
+              Call us :<a href="tel:895632547887">8956 3254 7887</a>
+            </p>
+            <div class="footer__social-container">
+              <a href="#" class="social__link"
+                ><img
+                  src="./img/instagram.svg"
+                  alt="Instagram"
+                  class="social__icon"
+              /></a>
+              <a href="#" class="social__link"
+                ><img
+                  src="./img/telegram.svg"
+                  alt="Telegram"
+                  class="social__icon"
+              /></a>
+              <a href="#" class="social__link"
+                ><img
+                  src="./img/twitter.svg"
+                  alt="Twitter"
+                  class="social__icon"
+              /></a>
+            </div>
+          </div>
+          <div class="footer__right">
+            <div class="footer__column">
+              <h4 class="footer__title">Shop</h4>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Products</h4>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Collection</h4>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Weekly updates</h4>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">About us</h4>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Lorem ipsum</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="footer__rights">Storelogo, 2023 All rights reserved</p>
+      </footer>
+      <div class="cart-modal" id="cart-modal">
+        <div class="cart-modal__overlay" data-cart-close></div>
+        <aside class="cart-modal__panel" aria-label="Shopping cart">
+          <button type="button" class="cart-modal__close" data-cart-close>
+            <img
+              src="./img/modal__close.svg"
+              alt="close cart button"
+              class="cart-modal__close-image"
+            />
+          </button>
+          <p class="cart-modal__label">box</p>
+          <h2 class="cart-modal__title">Your Bag</h2>
+          <ul class="cart-modal__list"></ul>
+          <div class="cart-modal__bottom">
+            <p class="cart-modal__total">
+              Total:<span class="cart-modal__total-price">$190.80</span>
+            </p>
+            <button type="button" class="cart-modal__checkout all__button">
+              Checkout
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>
