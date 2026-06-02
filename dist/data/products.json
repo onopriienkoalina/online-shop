@@ -1,0 +1,66 @@
+[
+    {
+        "id": "1",
+        "image": "./img/product1.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Forest"
+    },
+    {
+        "id": "2",
+        "image": "./img/product2.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Office"
+    },
+    {
+        "id": "3",
+        "image": "./img/product3.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Foxkid"
+    },
+    {
+        "id": "4",
+        "image": "./img/product4.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Foxkid"
+    },
+    {
+        "id": "5",
+        "image": "./img/product5.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Forest"
+    },
+    {
+        "id": "6",
+        "image": "./img/product6.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Other"
+    },
+    {
+        "id": "7",
+        "image": "./img/product7.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Forest"
+    },
+    {
+        "id": "8",
+        "image": "./img/product8.jpg",
+        "name": "Stylish chair",
+        "price": 120.00,
+        "raiting": "./img/rating.jpg",
+        "species": "Foxkid"
+    }
+]
